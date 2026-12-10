@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/cygnus-atratus> a eco:WaterbirdSpecimen ;
+    dct:title "Black Swan" ;
+    dwc:scientificName "Cygnus atratus" ;
+    dwc:vernacularName "Black swan" ;
+    dwc:order "Anseriformes" ;
+    dwc:family "Anatidae" ;
+    eco:bodyPlan "swan" ;
+    eco:bodyLengthM "1.2"^^xsd:decimal ;
+    eco:spanM "2.0"^^xsd:decimal ;
+    eco:adultMassKg "6.0"^^xsd:decimal ;
+    eco:groundContact "toe_or_web_y_0" ;
+    eco:buoyancySpecificGravity "0.62"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cygnus-atratus#socket_foot_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cygnus-atratus#socket_bill_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cygnus-atratus#socket_jetty_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cygnus-atratus#socket_gaze> .
