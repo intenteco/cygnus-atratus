@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/cygnus-atratus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/cygnus-atratus"
 "@type": "HypermediaAssetManifest"
 name: "cygnus-atratus"
 slug: "cygnus-atratus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:1d11853f25db886195b84cf11856d2536971dd02e25906883a502824a99d09d5"
   pre_upgrade_sha256: "1d11853f25db886195b84cf11856d2536971dd02e25906883a502824a99d09d5"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1776, 0.0, -0.6495]
+  aabb_max_m: [0.1776, 1.1415, 1.0654]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

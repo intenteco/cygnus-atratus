@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 232576,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cygnus-atratus\\dist\\cygnus-atratus.10d",
+    "path": "\\/?/<workspace>/eco-intent/cygnus-atratus/dist/cygnus-atratus.10d",
     "sha256": "4e2bb088da05c52147602acea55ff80c2f8f7935aa2fbade4bb709ab44a77b5b"
   },
   "textures": {
