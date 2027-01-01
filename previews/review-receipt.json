@@ -19,7 +19,7 @@
       0.5707299709320068,
       0.20793497562408447
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 27,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 14276,
     "vertex_count": 7258,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 232576,
-    "path": "\\/?/<workspace>/eco-intent/cygnus-atratus/dist/cygnus-atratus.10d",
-    "sha256": "4e2bb088da05c52147602acea55ff80c2f8f7935aa2fbade4bb709ab44a77b5b"
+    "bytes": 2104960,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\cygnus-atratus\\subd\\export\\cygnus-atratus-pbr.10d",
+    "sha256": "e43a544a819a130405cd34a46dae43d594613be0bafd02b08f0b98db6bcb1477"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 113815,
+      "bytes": 4745967,
       "camera_distance_applied": 2.9497737884521484,
       "camera_distance_requested": 2.9497737884521484,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "043ad39c07406e4d4e3311419cf6f242b79a534b308e8844a0b5920113cf9e4e",
+      "sha256": "a606ba3dd159157b9c2ac944e8fc19e53876d4088e2cbc919df2b3b09cd523b7",
       "width": 2048
     },
     {
-      "bytes": 111420,
+      "bytes": 4740378,
       "camera_distance_applied": 2.9497737884521484,
       "camera_distance_requested": 2.9497737884521484,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "52b7827f82576331d4ec86fa511bfcf98594b4bb011b08f001dc87ff5183ac1b",
+      "sha256": "c87b8d617eb76b9d49b43b597ef3619a56b1ac93560c83872edcf5a0d2d1dcc1",
       "width": 2048
     },
     {
-      "bytes": 104887,
+      "bytes": 4713347,
       "camera_distance_applied": 2.9497737884521484,
       "camera_distance_requested": 2.9497737884521484,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "50b81f79e6206918c8d5f88747f0596baea3e4a90833b9e06f02e65a24b51964",
+      "sha256": "38ca3ab471a671b1b77dec6d7b3174739c801b9f1f51f4d7a79a212f7e973038",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-21",
-  "slug": "cygnus-atratus",
-  "inspected_by_generator": false
+  ]
 }
