@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1438400,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cygnus-atratus\\dist\\cygnus-atratus-pbr.10d",
+    "path": "cygnus-atratus/dist/cygnus-atratus-pbr.10d",
     "sha256": "f6caf662e8e985cf80b605588d55379520d2a2620a4430cdc70ad6272ab602fc"
   },
   "textures": {
     "asset_key": "outputs/cygnus-atratus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\cygnus-atratus\\dist\\cygnus-atratus.hmc",
+    "hmc_path": "cygnus-atratus/dist/cygnus-atratus.hmc",
     "hmc_sha256": "e964c56005c7d82d28474e211f7f7ff3b738c6e1097548775fbb82fb2e23bb68",
     "requested": 2,
     "resident": 2
